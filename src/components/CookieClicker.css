@@ -1,0 +1,38 @@
+.cookie-clicker {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.cookie-clicker h2 {
+  color: #8B4513;
+}
+
+.points-display {
+  margin: 1rem 0;
+  font-size: 1.5rem;
+}
+
+.cookie-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  transition: transform 0.1s;
+}
+
+.cookie-button:hover {
+  transform: scale(1.1);
+}
+
+.cookie-button:active {
+  transform: scale(0.95);
+}
+
+.cookie-button img {
+  width: 150px;
+  height: 150px;
+  cursor: pointer;
+}

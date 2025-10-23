@@ -1,0 +1,6 @@
+MERK: Du må legge til en cookie.png fil her selv.
+
+Du kan laste ned et kjeks-bilde fra internett og plassere det i denne mappen.
+For eksempel fra: https://www.freepnglogos.com/pics/cookie
+
+Eller bruk et emoji-alternativ ved å endre CookieClicker.jsx til å vise 🍪 i stedet.
