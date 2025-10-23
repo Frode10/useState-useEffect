@@ -16,7 +16,7 @@ function CookieClicker() {
       </div>
       <button className="cookie-button" onClick={handleClick}>
         <img
-          src="/cookie-1.png"
+          src={`${import.meta.env.BASE_URL}cookie-1.png`}
           alt="Image of a Cookie"
         />
       </button>
